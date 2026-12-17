@@ -16,4 +16,13 @@
     <WSModTags.DuplicateTag>{0} is already in the custom tag list.</WSModTags.DuplicateTag>
     <WSModTags.TagsSaved>Workshop tags saved.</WSModTags.TagsSaved>
     <WSModTags.InvalidTagsBlocked>Workshop upload blocked because custom tags are invalid.</WSModTags.InvalidTagsBlocked>
+    <WSModTags.BuildAssetPacks>Build asset packs</WSModTags.BuildAssetPacks>
+    <WSModTags.AssetPackBuildPending>An asset pack build is already queued or running.</WSModTags.AssetPackBuildPending>
+    <WSModTags.AssetPackBuildSummary>Asset pack build results for {0}</WSModTags.AssetPackBuildSummary>
+    <WSModTags.AssetPackBuildNoFolders>No load folder contained a Textures or Sounds directory.</WSModTags.AssetPackBuildNoFolders>
+    <WSModTags.AssetPackBuildOutsideMod>The build stopped before writing any packs because a load folder is outside the mod.\n{0}</WSModTags.AssetPackBuildOutsideMod>
+    <WSModTags.AssetPackBuildRebuilt>Rebuilt {0} ({1} entries)</WSModTags.AssetPackBuildRebuilt>
+    <WSModTags.AssetPackBuildUpToDate>{0} is up to date ({1} entries)</WSModTags.AssetPackBuildUpToDate>
+    <WSModTags.AssetPackBuildFailed>Build failed for {0}</WSModTags.AssetPackBuildFailed>
+    <WSModTags.AssetPackBuildUnprocessed>Build skipped for {0} after an error</WSModTags.AssetPackBuildUnprocessed>
 </LanguageData>

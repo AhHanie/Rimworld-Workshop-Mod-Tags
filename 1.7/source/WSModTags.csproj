@@ -27,11 +27,13 @@
   <ItemGroup>
     <Reference Include="Assembly-CSharp"><HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityStubs"><HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Waylith.AssetBake"><HintPath>$(RimWorldDir)\Waylith.AssetBake.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="0Harmony"><HintPath>$(HarmonyDll)</HintPath><Private>false</Private></Reference>
   </ItemGroup>
   <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences;CoreCompile">
     <Error Condition="!Exists('$(RimWorldDir)\Assembly-CSharp.dll')" Text="Assembly-CSharp.dll missing from RimWorldDir" />
     <Error Condition="!Exists('$(RimWorldDir)\UnityStubs.dll')" Text="UnityStubs.dll missing from RimWorldDir" />
+    <Error Condition="!Exists('$(RimWorldDir)\Waylith.AssetBake.dll')" Text="Waylith.AssetBake.dll missing from RimWorldDir" />
     <Error Condition="!Exists('$(HarmonyDll)')" Text="Harmony 1.7 DLL missing from HarmonyDll" />
   </Target>
 </Project>
